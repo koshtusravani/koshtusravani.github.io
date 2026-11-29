@@ -4,28 +4,28 @@
   "followers": 0,
   "totalStars": 0,
   "totalForks": 0,
-  "contributionsLastYear": 143,
-  "commits": 96,
+  "contributionsLastYear": 144,
+  "commits": 97,
   "pullRequests": 9,
   "issues": 25,
   "privateContributions": 0,
-  "currentStreak": 1,
+  "currentStreak": 2,
   "longestStreak": 5,
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 53.8
+      "percent": 54.3
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
-      "percent": 37.8
+      "percent": 37.3
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 7.6
+      "percent": 7.5
     },
     {
       "name": "JavaScript",
@@ -44,13 +44,6 @@
     }
   ],
   "calendar": {
-    "2025-11-23": 0,
-    "2025-11-24": 0,
-    "2025-11-25": 0,
-    "2025-11-26": 0,
-    "2025-11-27": 0,
-    "2025-11-28": 0,
-    "2025-11-29": 0,
     "2025-11-30": 0,
     "2025-12-01": 0,
     "2025-12-02": 0,
@@ -414,7 +407,8 @@
     "2026-11-25": 0,
     "2026-11-26": 0,
     "2026-11-27": 0,
-    "2026-11-28": 4
+    "2026-11-28": 4,
+    "2026-11-29": 1
   },
-  "updatedAt": "2026-11-28T20:09:19+00:00"
+  "updatedAt": "2026-11-29T07:31:29+00:00"
 }
