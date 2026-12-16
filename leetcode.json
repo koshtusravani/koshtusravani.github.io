@@ -8,7 +8,7 @@
   "totalMedium": 2162,
   "hardSolved": 54,
   "totalHard": 1001,
-  "ranking": 564528,
+  "ranking": 562107,
   "acceptanceRate": 81.9,
   "submissionCalendar": {
     "1768694400": 3,
@@ -210,5 +210,5 @@
     "1797206400": 1,
     "1797292800": 1
   },
-  "updatedAt": "2026-12-16T08:37:42+00:00"
+  "updatedAt": "2026-12-16T21:06:52+00:00"
 }
