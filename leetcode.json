@@ -1,15 +1,15 @@
 {
   "username": "sravanikoshtu",
-  "totalSolved": 291,
+  "totalSolved": 292,
   "totalQuestions": 4151,
   "easySolved": 88,
   "totalEasy": 982,
-  "mediumSolved": 148,
+  "mediumSolved": 149,
   "totalMedium": 2166,
   "hardSolved": 55,
   "totalHard": 1003,
   "ranking": 555148,
-  "acceptanceRate": 82.0,
+  "acceptanceRate": 81.5,
   "submissionCalendar": {
     "1768694400": 3,
     "1768780800": 1,
@@ -211,7 +211,8 @@
     "1797292800": 1,
     "1797465600": 1,
     "1797552000": 1,
-    "1797638400": 1
+    "1797638400": 1,
+    "1797724800": 4
   },
-  "updatedAt": "2026-12-20T12:24:06+00:00"
+  "updatedAt": "2026-12-20T21:39:21+00:00"
 }
