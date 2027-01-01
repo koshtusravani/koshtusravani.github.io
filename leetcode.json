@@ -1,16 +1,17 @@
 {
   "username": "sravanikoshtu",
-  "totalSolved": 302,
+  "totalSolved": 303,
   "totalQuestions": 4157,
-  "easySolved": 93,
+  "easySolved": 94,
   "totalEasy": 983,
   "mediumSolved": 152,
   "totalMedium": 2168,
   "hardSolved": 57,
   "totalHard": 1006,
-  "ranking": 532266,
-  "acceptanceRate": 81.7,
+  "ranking": 529668,
+  "acceptanceRate": 81.8,
   "submissionCalendar": {
+    "1798761600": 1,
     "1768694400": 3,
     "1768780800": 1,
     "1778457600": 2,
@@ -224,5 +225,5 @@
     "1798588800": 1,
     "1798675200": 1
   },
-  "updatedAt": "2027-01-01T06:59:21+00:00"
+  "updatedAt": "2027-01-01T19:54:35+00:00"
 }
